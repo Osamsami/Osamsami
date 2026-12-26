@@ -1,29 +1,13 @@
-# Osam Sami
+**Hey, I'm Osam 👋**
 
-Final-Year BS Artificial Intelligence Student | Applied Machine Learning | Computer Vision | Model Evaluation | Python Engineering
+I'm a final-year Artificial Intelligence student at COMSATS University Islamabad, Wah Campus. I spend most of my time learning about machine learning, deep learning and computer vision, usually by trying things out in Python.
 
-I study at COMSATS University Islamabad, Wah Campus. I’m interested in how the choices we make during evaluation change what we can say about a model.
+What interests me most about AI is understanding how things work behind the scenes. I enjoy going from the mathematics of a model to its implementation, experimenting with it and figuring out where it works well and where it doesn't. I've been keeping some of these experiments in my [computer vision labs](https://github.com/Osamsami/CV-labs) and [machine learning projects](https://github.com/Osamsami/house-price-linear-regression).
 
-## Selected work
+Recently, Haris Khan and I worked on [VisionEvac](https://github.com/Osamsami/vision-evac-cpu-tracker), a project exploring how pedestrian tracking from video can inform crowd simulation. We also built [WattShare](https://github.com/Osamsami/WattShare.), a NetLogo simulation of solar energy sharing between households.
 
-### [VisionEvac](https://github.com/Osamsami/vision-evac-cpu-tracker)
+Alongside machine learning, I'm interested in the software engineering side of AI. I've worked with Flutter, FastAPI and Streamlit, and I enjoy exploring how models can become part of useful applications. [DietLog](https://github.com/Osamsami/dietlog) is one example of that.
 
-Muhammad Haris Khan and I studied pedestrian tracking and bottleneck flow. I worked on the evaluation and documented a camera projection error that invalidated our [early tracking results](https://github.com/Osamsami/CV-labs/blob/main/Lab09/Abstract-Intro-CFC-Paper/README.md).
+I'm still figuring out which problems I'd like to spend the next few years working on, but applied AI and computer vision are the areas I keep coming back to. I'd like to work on systems that are useful, reliable and understood beyond just their accuracy numbers.
 
-On five held-out recordings, a width-only rule predicted entrance flow more accurately than our NetLogo simulation. Its mean absolute error was 0.446 people per second, compared with 1.136 for the simulation. The [results and CPU measurements](https://github.com/Osamsami/vision-evac-cpu-tracker/blob/main/docs/RESULTS.md) also explain why the laptop runs do not establish real-time performance.
-
-### [California housing regression](https://github.com/Osamsami/multiple-linear-regression-ols-project)
-
-I fit preprocessing on the training rows and checked the NumPy least-squares predictions against scikit-learn. Fixing the imputation step changed [test RMSE](https://github.com/Osamsami/multiple-linear-regression-ols-project/blob/main/outputs/corrected/metrics.json) by just $1.33. The original evaluation still needed correcting because test rows had influenced the median.
-
-### [VisionOptim](https://github.com/Osamsami/VisionOptim-MLP-Image-Classification)
-
-I compared SGD and Adam using identical starting weights and batch order. Across three seeds on handwritten digits, [mean test accuracy](https://github.com/Osamsami/VisionOptim-MLP-Image-Classification/blob/main/results/digits.json) was 88.06% for SGD and 95.74% for Adam. The original Intel scene experiment remains unverified.
-
-## More projects
-
-- [CV labs](https://github.com/Osamsami/CV-labs) — My coursework on image features, classification and object detection.
-- [Ames house prices](https://github.com/Osamsami/house-price-linear-regression) — I use a shared prediction function for separate FastAPI and Streamlit interfaces. CI tests the widgets and the API container.
-- [WattShare](https://github.com/Osamsami/WattShare./tree/main) — Haris Khan and I modeled neighborhood solar trading in NetLogo. The default example uses synthetic households and reports simulated grid imports.
-
-I’m interested in applied ML and Python engineering roles where I can build models, test their assumptions and explain the results.
+Always happy to learn from others and collaborate on interesting projects. You can find me on [LinkedIn](https://www.linkedin.com/in/osam-sami-874236291/).
