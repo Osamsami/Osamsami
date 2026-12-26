@@ -1,14 +1,29 @@
-Hi there 👋. Thanks for stopping by.
-I suppose you're here to find out who I am and what I do.
+# Osam Sami
 
-I'm Osam Sami, an Artificial Intelligence undergraduate at COMSATS University, Pakistan.
+Final-Year BS Artificial Intelligence Student | Applied Machine Learning | Computer Vision | Model Evaluation | Python Engineering
 
-I spend most of my time learning and building things around machine learning. My interests revolve around understanding how intelligent systems work, not just using existing models. Right now that mostly means going deeper into machine learning, deep learning, and computer vision.
+I study at COMSATS University Islamabad, Wah Campus. I’m interested in how the choices we make during evaluation change what we can say about a model.
 
-I believe the best way to learn is by building. Most of my projects are an opportunity to apply theory to real problems while improving my software engineering skills along the way. So far I've worked on a House Price Predictor, where I built and deployed a complete machine learning pipeline, and DietLog, a nutrition tracking app that integrates vision models through the Gemini API.
+## Selected work
 
-My goal isn't just to train models, but to understand the full lifecycle of an AI application: from collecting and preparing data, to training, to deploying something reliable that people can actually use.
+### [VisionEvac](https://github.com/Osamsami/vision-evac-cpu-tracker)
 
-I'm particularly interested in applied AI, deep learning, and computer vision. As I keep learning, I hope to contribute to meaningful projects, work alongside people who know more than I do, and eventually build AI systems that solve real problems.
+Muhammad Haris Khan and I studied pedestrian tracking and bottleneck flow. I worked on the evaluation and documented a camera projection error that invalidated our [early tracking results](https://github.com/Osamsami/CV-labs/blob/main/Lab09/Abstract-Intro-CFC-Paper/README.md).
 
-There's still a long road ahead — and that's exactly what makes it exciting.
+On five held-out recordings, a width-only rule predicted entrance flow more accurately than our NetLogo simulation. Its mean absolute error was 0.446 people per second, compared with 1.136 for the simulation. The [results and CPU measurements](https://github.com/Osamsami/vision-evac-cpu-tracker/blob/main/docs/RESULTS.md) also explain why the laptop runs do not establish real-time performance.
+
+### [California housing regression](https://github.com/Osamsami/multiple-linear-regression-ols-project)
+
+I fit preprocessing on the training rows and checked the NumPy least-squares predictions against scikit-learn. Fixing the imputation step changed [test RMSE](https://github.com/Osamsami/multiple-linear-regression-ols-project/blob/main/outputs/corrected/metrics.json) by just $1.33. The original evaluation still needed correcting because test rows had influenced the median.
+
+### [VisionOptim](https://github.com/Osamsami/VisionOptim-MLP-Image-Classification)
+
+I compared SGD and Adam using identical starting weights and batch order. Across three seeds on handwritten digits, [mean test accuracy](https://github.com/Osamsami/VisionOptim-MLP-Image-Classification/blob/main/results/digits.json) was 88.06% for SGD and 95.74% for Adam. The original Intel scene experiment remains unverified.
+
+## More projects
+
+- [CV labs](https://github.com/Osamsami/CV-labs) — My coursework on image features, classification and object detection.
+- [Ames house prices](https://github.com/Osamsami/house-price-linear-regression) — I use a shared prediction function for separate FastAPI and Streamlit interfaces. CI tests the widgets and the API container.
+- [WattShare](https://github.com/Osamsami/WattShare./tree/main) — Haris Khan and I modeled neighborhood solar trading in NetLogo. The default example uses synthetic households and reports simulated grid imports.
+
+I’m interested in applied ML and Python engineering roles where I can build models, test their assumptions and explain the results.
